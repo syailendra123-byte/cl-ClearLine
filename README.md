@@ -15,6 +15,8 @@ Built with Python to make managing lines on the screen easier.
 2. Place the file in a dedicated folder (e.g., `C:\my-tools`).
 3. Add that folder to **Environment Variables (PATH)**.
 
+Please wait a moment for the content
+
 # Indonesian:
 Alat sederhana untuk mengontrol tampilan terminal. 
 Dibuat dengan Python untuk memudahkan manajemen baris di layar.
@@ -28,3 +30,5 @@ Dibuat dengan Python untuk memudahkan manajemen baris di layar.
 1. Download `cls.exe` dari bagian **Releases**.
 2. Masukkan file ke folder khusus (misal: `C:\my-tools`).
 3. Tambahkan folder tersebut ke **Environment Variables (PATH)**.
+
+Tunggu sebentar untuk isinya
